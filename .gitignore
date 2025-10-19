@@ -1,0 +1,114 @@
+# -----------------------------
+# Build and Object Files
+# -----------------------------
+bin/
+obj/
+out/
+publish/
+[Bb]uild/
+[Bb]uilds/
+
+# -----------------------------
+# User-specific Files
+# -----------------------------
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.userprefs
+
+# -----------------------------
+# IDE and Editor Files
+# -----------------------------
+.vs/
+.vscode/
+.idea/
+*.swp
+*.DS_Store
+
+# -----------------------------
+# Logs and Debug
+# -----------------------------
+*.log
+*.tlog
+*.svclog
+*.pdb
+*.tmp
+*.temp
+
+# -----------------------------
+# Test and Coverage Artifacts
+# -----------------------------
+TestResults/
+coverage/
+coverage*.xml
+*.coverage
+*.coveragexml
+*.trx
+
+# -----------------------------
+# Configuration Files (Sensitive)
+# -----------------------------
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# -----------------------------
+# Packages and Dependencies
+# -----------------------------
+*.nupkg
+*.snupkg
+packages/
+node_modules/
+bower_components/
+
+# -----------------------------
+# Publish Artifacts
+# -----------------------------
+wwwroot/
+dist/
+GeneratedFiles/
+_ReSharper.Caches/
+
+# -----------------------------
+# OS Files
+# -----------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# -----------------------------
+# TortoiseGit / Git Specific
+# -----------------------------
+*.orig
+*.rej
+*.bak
+*.patch
+*.diff
+*.merge
+*.GitBackup/
+
+# -----------------------------
+# Environment Files
+# -----------------------------
+.env
+.env.*
+*.local
+
+# -----------------------------
+# JetBrains Rider
+# -----------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# -----------------------------
+# Others
+# -----------------------------
+*.sqlite
+*.db
+*.bak
+*.log
